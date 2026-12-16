@@ -1,89 +1,19 @@
-A Java-based "Student Management System" designed to manage student records efficiently.
-This project allows users to 'add, view, update, delete, and search student details' using a simple and structured approach.
-It is developed as a "mini project" to understand core Java concepts and basic database/file handling.
+# Student Management System
 
-Features
+This Java 17 web application uses Javalin to manage student records, courses and attendance. It stores records in CSV files in the project's `data/` folder.
 
-* Add new student records
-* View all student details
-* Update existing student information
-* Delete student records
-* Search students by ID or name
-* User-friendly and menu-driven interface
+## Features
 
----
+- Add, list, update and delete student records, or look up a student by ID.
+- Manage courses and their offerings by semester, academic year and section.
+- Enroll students in course offerings and view enrollments.
+- Create attendance sessions, record attendance and view a summary for each student.
 
-##  Technologies Used
+## Run locally
 
-* **Programming Language:** Java
-* **IDE:** IntelliJ IDEA / Eclipse / NetBeans
-* **Concepts Used:**
+1. Install JDK 17 and open the nested `student-management-system/` folder containing `pom.xml` as a Maven project in your IDE.
+2. Let Maven load the dependencies. Set the working directory to the folder containing `pom.xml`.
+3. Run the main method in `com.pratham.mis.App`.
+4. Open [http://localhost:8080](http://localhost:8080) in your browser.
 
-  * OOP (Classes, Objects, Encapsulation)
-  * Collections / File Handling / JDBC *(based on your version)*
-  * Exception Handling
-  * Basic Input/Output
-
----
-
-## 📂 Project Structure
-
-```
-StudentManagementSystem/
-│
-├── src/
-│   ├── Student.java
-│   ├── StudentManager.java
-│   ├── Main.java
-│
-├── data/
-│   └── students.txt   (if file-based)
-│
-├── README.md
-```
-
-
----
-
-##  How It Works
-
-1. User selects an option from the menu
-2. System performs the selected operation
-3. Student data is stored and managed efficiently
-4. Changes are reflected immediately
-
----
-
-##  How to Run the Project
-
-1. Clone or download the project
-2. Open it in your preferred Java IDE
-3. Compile and run the `Main.java` file
-4. Follow on-screen instructions
-
----
-
-##  Sample Operations
-
-* **Add Student:** Enter ID, Name, Age, Course
-* **View Students:** Displays all stored records
-* **Update Student:** Modify existing details
-* **Delete Student:** Remove a student record
-* **Search Student:** Find student by ID or name
-
----
-
-##  Objective of the Project
-
-* To understand **Java programming fundamentals**
-* To apply **object-oriented concepts in real-world scenarios**
-* To gain hands-on experience in **data management systems**
-
----
-
-##  Future Enhancements
-
-* GUI using **Java Swing / JavaFX**
-* Database integration using **MySQL & JDBC**
-* Login & authentication system
-* Export data to Excel/PDF
+On startup, the app creates any missing CSV files with column headers. To try the student API, open [GET /api/students](http://localhost:8080/api/students) while the server is running.
